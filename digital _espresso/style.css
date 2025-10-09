@@ -1,0 +1,54 @@
+/* Matcha Latte palette */
+:root{
+  --bg:#f3f7f2;          /* page background */
+  --card:#ffffff;        /* content panels */
+  --brand:#2f7d32;       /* header/footer */
+  --text:#1f2937;        /* body text */
+}
+
+*{box-sizing:border-box}
+html, body { margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+/* Header + nav (unchanged layout, new colors) */
+header {
+  background-color: var(--brand);
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a.active {
+  text-decoration: underline;
+}
+
+/* CENTERED content block like your first version */
+main {
+  padding: 2rem;
+  background-color: var(--card);
+  margin: 1rem auto;     /* centers the block */
+  width: 90%;
+  max-width: 800px;      /* keeps it narrow/centered */
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.05); /* optional subtle depth */
+}
+
+/* Footer (same layout, new color) */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: var(--brand);
+  color: white;
+}
