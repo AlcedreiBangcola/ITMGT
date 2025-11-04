@@ -1,0 +1,18 @@
+<h1>CafeGo</h1>
+<p><a href="/">Home</a> | <a href="/cart/">My cart</a></p>
+
+<h2>Transaction history for {{ .User.Username }}</h2>
+
+{{ range $t := .Transactions }}
+  <div style="margin-bottom: 1rem;">
+    <h3>Transaction #{{ $t.Id }} — {{ $t.CreatedAt }}</h3>
+    <ul>
+      {{ range $it := $t.Items }}
+        <li>{{ $it.Quantity }} × {{ $it.ProductName }} @ PHP {{ $it.Price }}</li>
+      {{ end }}
+    </ul>
+    <p><strong>Total:</strong> PHP {{ $t.Total }}</p>
+  </div>
+{{ else }}
+  <p>No transactions yet.</p>
+{{ end }}
